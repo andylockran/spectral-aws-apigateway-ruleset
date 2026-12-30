@@ -21,7 +21,7 @@ jobs:
       actions: read
       contents: read
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Checkov GitHub Action
         uses: bridgecrewio/checkov-action@v12
         with:
@@ -31,7 +31,7 @@ jobs:
           external_checks_repos: https://github.com/andylockran/checkov_custom_policies
         
       - name: Upload SARIF file
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         
         # Results are generated only on a success or failure
         # this is required since GitHub by default won't run the next step
@@ -51,7 +51,7 @@ jobs:
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v7
       with:
