@@ -44,7 +44,7 @@
   "overrides": {
     "@rollup/plugin-commonjs": "^29.1.1",
     "glob": "^15.0.3",
-    "minimatch": "^11.0.12"
+    "minimatch": "^11.0.31"
   },
   "jest": {
     "verbose": true,
